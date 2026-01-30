@@ -2,13 +2,13 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { motion } from "framer-motion";
+import { motion, Variants } from "framer-motion";
 
 export default function Frame() {
     const pathname = usePathname();
     const currentYear = new Date().getFullYear();
 
-    const fadeVariant = {
+    const fadeVariant: Variants = {
         hidden: { opacity: 0 },
         visible: { opacity: 1, transition: { duration: 1.2, ease: "easeOut" } },
     };
